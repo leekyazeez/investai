@@ -1,0 +1,182 @@
+{
+  "summary": "Example operates in software, and its revenue grew 4% over the previous year. Its beta of 1.6 suggests the shares have tended to move more than the market.",
+  "strengths": [
+    {
+      "title": "Growing sales",
+      "explanation": "Revenue grew 4% over the past 12 months. That gives the business more sales to cover expenses. Check whether costs rose faster before assuming profits improved.",
+      "citations": [
+        "revenue_growth_yoy"
+      ]
+    }
+  ],
+  "risks": [
+    {
+      "title": "Market sensitivity",
+      "explanation": "Beta was 1.6, above the market benchmark of 1.0. This suggests the shares tended to move more than the market. Past sensitivity can change as the business evolves.",
+      "citations": [
+        "beta"
+      ]
+    }
+  ],
+  "questions": [
+    "What drove the change in sales in the latest 10-K?",
+    "How did expenses change over the same period?"
+  ],
+  "symbol": "AAPL",
+  "snapshot": "2026-12-23T05:13:27.399067+00:00/2026-12-23T05:13:27.463774+00:00",
+  "metrics": [
+    {
+      "metric_id": "price",
+      "name": "Share price",
+      "value": 100,
+      "unit": "USD",
+      "display": "100.00 USD",
+      "as_of": "2024-01-01T00:00:00+00:00",
+      "time_source": "quote"
+    },
+    {
+      "metric_id": "change",
+      "name": "Daily change ($)",
+      "value": null,
+      "unit": "USD",
+      "display": null,
+      "as_of": "2024-01-01T00:00:00+00:00",
+      "time_source": "quote"
+    },
+    {
+      "metric_id": "change_percent",
+      "name": "Daily change (%)",
+      "value": null,
+      "unit": "%",
+      "display": null,
+      "as_of": "2024-01-01T00:00:00+00:00",
+      "time_source": "quote"
+    },
+    {
+      "metric_id": "market_cap",
+      "name": "Market cap",
+      "value": 2500000000,
+      "unit": "USD",
+      "display": "$2.5B",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "pe_ttm",
+      "name": "Trailing P/E",
+      "value": 20,
+      "unit": "×",
+      "display": "20×",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "eps_ttm",
+      "name": "Trailing EPS",
+      "value": 5,
+      "unit": "USD",
+      "display": "5.00 USD",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "revenue_growth_yoy",
+      "name": "Revenue growth (YoY)",
+      "value": 4,
+      "unit": "%",
+      "display": "4%",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "gross_margin_ttm",
+      "name": "Gross margin (TTM)",
+      "value": 57.25,
+      "unit": "%",
+      "display": "57.25%",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "net_margin_ttm",
+      "name": "Net margin (TTM)",
+      "value": 14.8,
+      "unit": "%",
+      "display": "14.8%",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "debt_to_equity",
+      "name": "Debt to equity (quarterly)",
+      "value": 0.65,
+      "unit": "×",
+      "display": "0.65×",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "roe_ttm",
+      "name": "Return on equity (TTM)",
+      "value": 18.2,
+      "unit": "%",
+      "display": "18.2%",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "beta",
+      "name": "Beta",
+      "value": 1.6,
+      "unit": "ratio",
+      "display": "1.6",
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "high_52w",
+      "name": "52-week high",
+      "value": null,
+      "unit": "USD",
+      "display": null,
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    },
+    {
+      "metric_id": "low_52w",
+      "name": "52-week low",
+      "value": null,
+      "unit": "USD",
+      "display": null,
+      "as_of": "2026-12-23T05:13:27.463774+00:00",
+      "time_source": "retrieved"
+    }
+  ],
+  "data_completeness": {
+    "available_count": 10,
+    "total_count": 14,
+    "missing_fields": [
+      "change",
+      "change_percent",
+      "high_52w",
+      "low_52w"
+    ],
+    "quote": {
+      "available_count": 1,
+      "total_count": 3,
+      "missing_fields": [
+        "change",
+        "change_percent"
+      ]
+    },
+    "fundamentals": {
+      "available_count": 9,
+      "total_count": 11,
+      "missing_fields": [
+        "high_52w",
+        "low_52w"
+      ]
+    }
+  },
+  "disclaimer": "AI-generated educational research. Check the evidence before drawing conclusions. No personalized advice."
+}
